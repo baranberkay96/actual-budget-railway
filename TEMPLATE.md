@@ -1,4 +1,4 @@
-# TEMPLATE: Actual Budget 26.11 (Personal Finance, Sync Server)
+# TEMPLATE: Actual Budget (Personal Finance, Sync Server)
 
 Composer spec. `template.json` is the machine-readable copy.
 
